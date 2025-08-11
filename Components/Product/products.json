@@ -1,0 +1,59 @@
+[
+  {
+    "name": "Teddy Chocolate",
+    "image": "/Assets/Images/chocolate.png",
+    "price": 960,
+    "originalPrice": 990,
+    "rating": 5
+    
+  },
+  {
+    "name": "Camera",
+    "image": "/Assets/Images/camera.png",
+    "price": 1100,
+    "originalPrice": 1200,
+    "rating": 5
+  },
+  {
+    "name": "Laptop",
+    "image": "/Assets/Images/laptop.png",
+    "price": 660,
+    "originalPrice": 700,
+    "rating": 5
+  },
+  {
+    "name": "Cream",
+    "image": "/Assets/Images/cream.png",
+    "price": 1100,
+    "originalPrice": 1200,
+    "rating": 5
+  },
+  {
+    "name": "Car",
+    "image": "/Assets/Images/car.png",
+    "price": 1100,
+    "originalPrice": 1200,
+    "rating": 5
+  },
+  {
+    "name": "Shoes",
+    "image": "/Assets/Images/shoes.png",
+    "price": 1100,
+    "originalPrice": 1200,
+    "rating": 5
+  },
+  {
+    "name": "Gaming Remote",
+    "image": "/Assets/Images/remote.png",
+    "price": 1100,
+    "originalPrice": 1200,
+    "rating": 5
+  },
+  {
+    "name": "Jacket",
+    "image": "/Assets/Images/jacket.png",
+    "price": 660,
+    "originalPrice": 700,
+    "rating": 5
+  }
+]

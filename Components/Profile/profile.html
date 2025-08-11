@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Exclusive Login Page</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+  <script src="/Components/Profile/profile.js"></script>
+
+</head>
+<body>
+
+<div class="bg-dark text-white text-center py-1 small">
+  Summer Sale For All Swim Suits And Free Express Delivery – OFF 50%! 
+  <a href="#" class="text-white text-decoration-none ms-1">ShopNow</a>
+</div>
+
+<!-- Header Start -->
+<header class="bg-light py-3">
+  <div class="container d-flex justify-content-between align-items-center">
+    <h4 class="mb-0">Exclusive</h4>
+    <nav class="d-none d-md-flex gap-4">
+      <a href="#" class="text-dark text-decoration-none">Home</a>
+      <a href="#" class="text-dark text-decoration-none">Contact</a>
+      <a href="#" class="text-dark text-decoration-none">About</a>
+      <a href="#" class="text-dark text-decoration-none">Sign Up</a>
+    </nav>
+    <div>
+      <input type="text" placeholder="Search..." class="p-1 rounded">
+      <i class="bi bi-heart fs-5 mx-3"></i>          <!-- Wishlist -->
+      <i class="bi bi-cart fs-5 mx-3"></i>           <!-- Cart -->
+      <i class="bi bi-person-circle fs-5 mx-3"></i>  <!-- Avatar -->
+    </div>
+  </div>
+</header>
+<!--  Header End -->
+
+
+
+
+
+<div class="container my-4 border border-danger p-4 rounded">
+  <h5 class="text-danger mb-4">Edit Your Profile</h5>
+  <form onsubmit="return validateForm()">
+    
+    <!-- Name and Email -->
+    <div class="row mb-3">
+      <div class="col-md-6">
+        <label class="form-label">First Name</label>
+        <input type="text" class="form-control" required>
+      </div>
+      <div class="col-md-6">
+        <label class="form-label">Last Name</label>
+        <input type="text" class="form-control" required>
+      </div>
+    </div>
+
+    <!-- Email and Address -->
+    <div class="row mb-3">
+      <div class="col-md-6">
+        <label class="form-label">Email</label>
+        <input type="email" class="form-control" required>
+      </div>
+      <div class="col-md-6">
+        <label class="form-label">Address</label>
+        <input type="text" class="form-control" required>
+      </div>
+    </div>
+
+    <!-- Gender and Interests -->
+    <div class="row mb-3">
+      <div class="col-md-6">
+        <label class="form-label">Gender</label>
+        <div class="form-check">
+          <input class="form-check-input" type="radio" name="gender" id="male" required>
+          <label class="form-check-label" for="male">Male</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="radio" name="gender" id="female">
+          <label class="form-check-label" for="female">Female</label>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label">Interests</label>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="gaming">
+          <label class="form-check-label" for="gaming">Gaming</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="mobiles">
+          <label class="form-check-label" for="mobiles">Mobiles</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="laptop">
+          <label class="form-check-label" for="laptop">Laptop</label>
+        </div>
+      </div>
+    </div>
+
+    <!-- Country, State, City -->
+    <div class="row mb-3">
+      <div class="col-md-4">
+        <label class="form-label">Country</label>
+        <input type="text" class="form-control" required>
+      </div>
+      <div class="col-md-4">
+        <label class="form-label">State</label>
+        <input type="text" class="form-control" required>
+      </div>
+      <div class="col-md-4">
+        <label class="form-label">City</label>
+        <input type="text" class="form-control" required>
+      </div>
+    </div>
+
+    <!-- Mobile -->
+    <div class="mb-3">
+      <label class="form-label">Mobile Number</label>
+      <input type="text" class="form-control" id="mobile" maxlength="10" required placeholder="10-digit Indian number">
+      <div class="form-text text-danger d-none" id="mobile-error">Enter valid 10-digit number (digits only)</div>
+    </div>
+
+    <!-- Password -->
+    <h6 class="mt-4 mb-2">Password Changes</h6>
+    <div class="mb-2">
+      <input type="password" class="form-control" placeholder="Current Password" required>
+    </div>
+    <div class="mb-2">
+      <input type="password" class="form-control" placeholder="New Password" required>
+    </div>
+    <div class="mb-3">
+      <input type="password" class="form-control" placeholder="Confirm New Password" required>
+    </div>
+
+    <!-- Buttons -->
+    <div class="d-flex justify-content-between">
+      <button type="reset" class="btn btn-secondary">Cancel</button>
+      <button type="submit" class="btn btn-danger">Save Changes</button>
+    </div>
+  </form>
+</div>
+
+
+
+<!-- Footer Start -->
+<footer class="bg-dark text-white py-5">
+  <div class="container">
+    <div class="row text-start">
+      <div class="col-md-2 mb-4">
+        <h5>Exclusive</h5>
+        <p>Subscribe</p>
+        <p>Get 10% off your first order</p>
+        <div class="d-flex">
+          <input type="email" placeholder="Email" class="p-1 me-2 w-100">
+          <button class="btn btn-light btn-sm">➤</button>
+        </div>
+      </div>
+
+      <div class="col-md-2 mb-4">
+        <h6>Support</h6>
+        <p>111 Bijoy sarani, Dhaka</p>
+        <p>exclusive@gmail.com</p>
+        <p>+88015-88888-9999</p>
+      </div>
+
+      <div class="col-md-2 mb-4">
+        <h6>Account</h6>
+        <p><a href="#" class="text-white text-decoration-none">My Account</a></p>
+        <p><a href="#" class="text-white text-decoration-none">Login / Register</a></p>
+        <p><a href="#" class="text-white text-decoration-none">Cart</a></p>
+        <p><a href="#" class="text-white text-decoration-none">Wishlist</a></p>
+        <p><a href="#" class="text-white text-decoration-none">Shop</a></p>
+      </div>
+
+      <div class="col-md-2 mb-4">
+        <h6>Quick Link</h6>
+        <p><a href="#" class="text-white text-decoration-none">Privacy Policy</a></p>
+        <p><a href="#" class="text-white text-decoration-none">Terms Of Use</a></p>
+        <p><a href="#" class="text-white text-decoration-none">FAQ</a></p>
+        <p><a href="#" class="text-white text-decoration-none">Contact</a></p>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <h6>Download App</h6>
+        <p>Save $3 with App New User Only</p>
+      </div>
+    </div>
+
+    <div class="text-center border-top pt-3 mt-4">
+      <small>© Copyright Rimel 2022. All rights reserved</small>
+    </div>
+  </div>
+</footer>
+<!-- Footer End -->
+
+
+
+
+
+</body>
+</html>
