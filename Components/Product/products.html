@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Exclusive Page</title>
+  <title>Product Page</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="/Components/Product/products.js"></script>
+  <script src="./products.js" ></script>
   
 
 </head>
@@ -28,10 +28,11 @@
         <a href="#" class="text-dark text-decoration-none">Sign Up</a>
       </nav>
 
-      <div>
-        <input type="text" placeholder="Search..." class="p-1 rounded">
-        <i class="bi bi-heart fs-5 mx-2"></i>          <!-- Wishlist -->
-        <i class="bi bi-cart fs-5 mx-2"></i>           <!-- Cart -->
+      <div class="d-flex align-items-center">
+        <input type="text" placeholder="Search..." class="p-1 rounded me-2">
+        <a href="/Components/Wishlist/wishlist.html"><i class="bi bi-heart fs-5 mx-2"></i></a> <!-- Wishlist -->
+        <a href="/Components/Cart/cart.html"><i class="bi bi-cart fs-5 mx-2"></i></a> <!-- cart -->
+        
       </div>
     </div>
   </header>
@@ -45,14 +46,14 @@
       <!-- Slide 1 -->
       <div class="carousel-item active" data-bs-interval="3000">
         <div style="background:#000; height:400px; display:flex; justify-content:center; align-items:center;">
-          <img src="/Assets/Images/slide1.png" alt="Slide 1" class="img-fluid" style="max-height:100%; max-width:100%; object-fit:contain;" />
+          <img src="../../Assets/Images/slide1.png" alt="Slide 1" class="img-fluid" style="max-height:100%; max-width:100%; object-fit:contain;" />
         </div>
       </div>
 
       <!-- Slide 2 -->
       <div class="carousel-item" data-bs-interval="3000">
         <div style="background:#000; height:400px; display:flex; justify-content:center; align-items:center;">
-          <img src="/Assets/Images/slide2.png" alt="Slide 2" class="img-fluid" style="max-height:100%; max-width:100%; object-fit:contain;" />
+          <img src="../../Assets/Images/slide2.png" alt="Slide 2" class="img-fluid" style="max-height:100%; max-width:100%; object-fit:contain;" />
         </div>
       </div>
 
@@ -63,6 +64,7 @@
   <!-- Product Cards Section -->
   <div class="container my-5">
     <h4 class="mb-4">Explore Our Products</h4>
+    
     <div class="row g-4" id="product-container"></div>
   </div>
 
@@ -70,24 +72,24 @@
 
   <!-- View All Products button -->
   <div class="text-center mt-4">
-    <a href="all-products.html" class="btn btn-success btn-lg">View All Products</a>
+    <a href="#" class="btn btn-success btn-lg">View All Products</a>
   </div>
 
   <!-- Features with Grid -->
   <div class="container my-5">
     <div class="row g-4 text-center">
       <div class="col-12 col-md-4">
-        <img src="/Assets/Images/fastdelivery.png" class="img-fluid mb-2" alt="Free & Fast Delivery" style="max-width:80px;">
+        <img src="../../Assets/Images/fastdelivery.png" class="img-fluid mb-2" alt="Free & Fast Delivery" style="max-width:80px;">
         <h6>Free & Fast Delivery</h6>
         <p>Free delivery for all orders over $140</p>
       </div>
       <div class="col-12 col-md-4">
-        <img src="/Assets/Images/customerservice.png" class="img-fluid mb-2" alt="24/7 Customer Service" style="max-width:80px;">
+        <img src="../../Assets/Images/customerservice.png" class="img-fluid mb-2" alt="24/7 Customer Service" style="max-width:80px;">
         <h6>24/7 Customer Service</h6>
         <p>Friendly 24/7 customer support</p>
       </div>
       <div class="col-12 col-md-4">
-        <img src="/Assets/Images/moneyback.png" class="img-fluid mb-2" alt="Money Back Guarantee" style="max-width:80px;">
+        <img src="../../Assets/Images/moneyback.png" class="img-fluid mb-2" alt="Money Back Guarantee" style="max-width:80px;">
         <h6>Money Back Guarantee</h6>
         <p>We return money within 30 days</p>
       </div>
@@ -132,11 +134,26 @@
           <p><a href="#" class="text-white text-decoration-none">Contact</a></p>
         </div>
 
-        <div class="col-md-4 mb-4">
-          <h6>Download App</h6>
-          <p>Save $3 with App New User Only</p>
+        <!-- Download App & Social -->
+      <div class="col-md-4 mb-3">
+        <h6>Download App</h6>
+        <p>Save $3 with App New User Only</p>
+        <div class="mb-2">
+          <img src="/Assets/Images/Qrcode.png" alt="QR Code" style="width:80px;">
+        </div>
+        <div class="d-flex gap-2 mb-2">
+          <a href="#"><img src="/Assets/Images/googleplay.png" alt="Google Play" style="height:30px;"></a>
+          <a href="#"><img src="/Assets/Images/appstore.png" alt="App Store" style="height:30px;"></a>
+        </div>
+        <div class="d-flex gap-2">
+          <a href="#" class="text-white"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-white"><i class="bi bi-twitter"></i></a>
+          <a href="#" class="text-white"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="text-white"><i class="bi bi-linkedin"></i></a>
         </div>
       </div>
+
+    </div>
 
       <div class="text-center border-top pt-3 mt-4">
         <small>© Copyright Rimel 2022. All rights reserved</small>
@@ -146,4 +163,4 @@
   <!-- Footer End -->
 
 </body>
-</html>
+</html>  

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Checkout Page</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+  <div class="bg-dark text-white text-center py-1 small">
+    Summer Sale For All Swim Suits And Free Express Delivery – OFF 50%! 
+    <a href="#" class="text-white text-decoration-none ms-1">ShopNow</a>
+  </div>
+
+  <!-- Header Start -->
+  <header class="bg-light py-3">
+    <div class="container d-flex justify-content-between align-items-center">
+      <h4 class="mb-0">Exclusive</h4>
+      <nav class="d-none d-md-flex gap-4">
+        <a href="#" class="text-dark text-decoration-none">Home</a>
+        <a href="#" class="text-dark text-decoration-none">Contact</a>
+        <a href="#" class="text-dark text-decoration-none">About</a>
+        <a href="#" class="text-dark text-decoration-none">Sign Up</a>
+      </nav>
+
+      <div class="d-flex align-items-center">
+        <input type="text" placeholder="Search..." class="p-1 rounded" />
+        <a href="/Components/Wishlist/wishlist.html"><i class="bi bi-heart fs-5 mx-2"></i></a>
+        <a href="/Components/Cart/cart.html"><i class="bi bi-cart fs-5 mx-2"></i></a>
+        <div class="dropdown">
+          <a href="#" class="text-decoration-none" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="bi bi-person-circle fs-5 mx-3"></i>
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="/Components/Profile/profile.html">Edit Profile</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/login.html" id="logout-link">Logout</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- Header End -->
+
+  
+  <!-- Main Content -->
+  <div class="container my-5">
+    <div class="row">
+     
+      <div class="col-lg-7">
+        <h3 class="mb-4">Billing Details</h3>
+        <form>
+          <div class="mb-3">
+            <label class="form-label">First Name*</label>
+            <input type="text" class="form-control" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Company Name</label>
+            <input type="text" class="form-control">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Street Address*</label>
+            <input type="text" class="form-control" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Apartment, floor, etc. (optional)</label>
+            <input type="text" class="form-control">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Town/City*</label>
+            <input type="text" class="form-control" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Phone Number*</label>
+            <input type="tel" class="form-control" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Email Address*</label>
+            <input type="email" class="form-control" required>
+          </div>
+          <div class="form-check mb-3">
+            <input class="form-check-input" type="checkbox" id="save-info">
+            <label class="form-check-label" for="save-info">
+              Save this information for faster check-out next time
+            </label>
+          </div>
+        </form>
+      </div>
+
+      <div class="col-lg-5">
+        <div class="border p-4 rounded" id="order-summary">
+          <div id="order-items"></div>
+          <hr>
+          <div class="d-flex justify-content-between">
+            <span>Subtotal:</span>
+            <span id="subtotal">$0</span>
+          </div>
+          <div class="d-flex justify-content-between">
+            <span>Shipping:</span>
+            <span>Free</span>
+          </div>
+          <div class="d-flex justify-content-between">
+            <strong>Total:</strong>
+            <strong id="total">$0</strong>
+          </div>
+          <hr>
+
+          <!-- Payment Methods -->
+          <div class="mb-3">
+            <input type="radio" name="payment" id="bank" class="form-check-input">
+            <label for="bank" class="form-check-label">Bank               <img src="/Assets/Images/payment.png" alt="Visa" >
+</label>
+           
+          </div>
+          <div class="mb-3">
+            <input type="radio" name="payment" id="cod" class="form-check-input" checked>
+            <label for="cod" class="form-check-label">Cash on Delivery</label>
+          </div>
+
+          <!-- Coupon -->
+          <div class="input-group mb-3">
+            <input type="text" class="form-control" placeholder="Coupon Code" id="coupon">
+            <button class="btn btn-danger" id="apply-coupon">Apply Coupon</button>
+          </div>
+
+          <!-- Place Order Button -->
+          <button class="btn btn-danger w-100" id="place-order">Place Order</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer Start -->
+  <footer class="bg-dark text-white py-5">
+    <div class="container">
+      <div class="row text-start">
+        <div class="col-md-2 mb-4">
+          <h5>Exclusive</h5>
+          <p>Subscribe</p>
+          <p>Get 10% off your first order</p>
+          <div class="d-flex">
+            <input type="email" placeholder="Email" class="p-1 me-2 w-100" />
+            <button class="btn btn-light btn-sm">➤</button>
+          </div>
+        </div>
+        <div class="col-md-2 mb-4">
+          <h6>Support</h6>
+          <p>111 Bijoy sarani, Dhaka</p>
+          <p>exclusive@gmail.com</p>
+          <p>+88015-88888-9999</p>
+        </div>
+        <div class="col-md-2 mb-4">
+          <h6>Account</h6>
+          <p><a href="#" class="text-white text-decoration-none">My Account</a></p>
+          <p><a href="#" class="text-white text-decoration-none">Login / Register</a></p>
+          <p><a href="#" class="text-white text-decoration-none">Cart</a></p>
+          <p><a href="#" class="text-white text-decoration-none">Wishlist</a></p>
+          <p><a href="#" class="text-white text-decoration-none">Shop</a></p>
+        </div>
+        <div class="col-md-2 mb-4">
+          <h6>Quick Link</h6>
+          <p><a href="#" class="text-white text-decoration-none">Privacy Policy</a></p>
+          <p><a href="#" class="text-white text-decoration-none">Terms Of Use</a></p>
+          <p><a href="#" class="text-white text-decoration-none">FAQ</a></p>
+          <p><a href="#" class="text-white text-decoration-none">Contact</a></p>
+        </div>
+
+        <!-- Download App & Social -->
+      <div class="col-md-4 mb-3">
+        <h6>Download App</h6>
+        <p>Save $3 with App New User Only</p>
+        <div class="mb-2">
+          <img src="/Assets/Images/Qrcode.png" alt="QR Code" style="width:80px;">
+        </div>
+        <div class="d-flex gap-2 mb-2">
+          <a href="#"><img src="/Assets/Images/googleplay.png" alt="Google Play" style="height:30px;"></a>
+          <a href="#"><img src="/Assets/Images/appstore.png" alt="App Store" style="height:30px;"></a>
+        </div>
+        <div class="d-flex gap-2">
+          <a href="#" class="text-white"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-white"><i class="bi bi-twitter"></i></a>
+          <a href="#" class="text-white"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="text-white"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+
+        <div class="col-md-4 mb-4">
+          <h6>Download App</h6>
+          <p>Save $3 with App New User Only</p>
+        </div>
+      </div>
+      <div class="text-center border-top pt-3 mt-4">
+        <small>© Copyright Rimel 2022. All rights reserved</small>
+      </div>
+    </div>
+  </footer>
+  <!-- Footer End -->
+
+  <script src="./checkout.js"></script>
+</body>
+</html>

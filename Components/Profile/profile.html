@@ -3,11 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Exclusive Login Page</title>
+  <title>Profile Page</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
   <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
-  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
   <script src="/Components/Profile/profile.js"></script>
 
 </head>
@@ -28,18 +29,23 @@
       <a href="#" class="text-dark text-decoration-none">About</a>
       <a href="#" class="text-dark text-decoration-none">Sign Up</a>
     </nav>
-    <div>
-      <input type="text" placeholder="Search..." class="p-1 rounded">
-      <i class="bi bi-heart fs-5 mx-3"></i>          <!-- Wishlist -->
-      <i class="bi bi-cart fs-5 mx-3"></i>           <!-- Cart -->
-      <i class="bi bi-person-circle fs-5 mx-3"></i>  <!-- Avatar -->
-    </div>
+    <div class="d-flex align-items-center">
+  <input type="text" class="form-control me-2" placeholder="Search...">
+ <a href="/Components/Wishlist/wishlist.html"><i class="bi bi-heart fs-5 mx-2"></i></a>
+  <a href="/Components/Cart/cart.html"><i class="bi bi-cart fs-5 mx-2"></i></a>
+  <!-- Avatar Dropdown -->
+  <div class="dropdown">
+    <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+      <i class="bi bi-person-circle fs-5 mx-2"></i>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end">
+      <li><a class="dropdown-item" href="/login.html">Logout</a></li>
+    </ul>
   </div>
+</div>
+
 </header>
 <!--  Header End -->
-
-
-
 
 
 <div class="container my-4 border border-danger p-4 rounded">
@@ -101,40 +107,56 @@
       </div>
     </div>
 
-    <!-- Country, State, City -->
-    <div class="row mb-3">
-      <div class="col-md-4">
-        <label class="form-label">Country</label>
-        <input type="text" class="form-control" required>
-      </div>
-      <div class="col-md-4">
-        <label class="form-label">State</label>
-        <input type="text" class="form-control" required>
-      </div>
-      <div class="col-md-4">
-        <label class="form-label">City</label>
-        <input type="text" class="form-control" required>
-      </div>
-    </div>
+<div class="row mb-3">
+  <div class="col-md-4">
+    <label class="form-label">Country</label>
+    <select class="form-select" id="country" required>
+      <option value="">Select Country</option>
+      <option value="India">India</option>
+      <option value="USA">USA</option>
+      <option value="UK">UK</option>
+      <option value="Canada">Canada</option>
+    </select>
+  </div>
+  <div class="col-md-4">
+    <label class="form-label">State</label>
+    <select class="form-select" id="state" required>
+      <option value="">Select State</option>
+      <option value="Gujarat">Gujarat</option>
+      <option value="California">California</option>
+      <option value="London">London</option>
+      <option value="Ontario">Ontario</option>
+    </select>
+  </div>
+  <div class="col-md-4">
+    <label class="form-label">City</label>
+    <select class="form-select" id="city" required>
+      <option value="">Select City</option>
+      <option value="Ahmedabad">Ahmedabad</option>
+      <option value="Los Angeles">Los Angeles</option>
+      <option value="London City">London City</option>
+      <option value="Toronto">Toronto</option>
+    </select>
+  </div>
+</div>
 
     <!-- Mobile -->
-    <div class="mb-3">
+  <div class="mb-3">
       <label class="form-label">Mobile Number</label>
       <input type="text" class="form-control" id="mobile" maxlength="10" required placeholder="10-digit Indian number">
       <div class="form-text text-danger d-none" id="mobile-error">Enter valid 10-digit number (digits only)</div>
-    </div>
+  </div>
 
-    <!-- Password -->
-    <h6 class="mt-4 mb-2">Password Changes</h6>
-    <div class="mb-2">
-      <input type="password" class="form-control" placeholder="Current Password" required>
-    </div>
-    <div class="mb-2">
-      <input type="password" class="form-control" placeholder="New Password" required>
-    </div>
-    <div class="mb-3">
-      <input type="password" class="form-control" placeholder="Confirm New Password" required>
-    </div>
+  <div class="mb-2">
+  <input type="password" class="form-control" id="currentPassword" placeholder="Current Password" required>
+</div>
+<div class="mb-2">
+  <input type="password" class="form-control" id="newPassword" placeholder="New Password" required>
+</div>
+<div class="mb-3">
+  <input type="password" class="form-control" id="confirmNewPassword" placeholder="Confirm New Password" required>
+  <div class="form-text text-danger d-none" id="password-error"></div>
+</div>
 
     <!-- Buttons -->
     <div class="d-flex justify-content-between">
@@ -143,8 +165,6 @@
     </div>
   </form>
 </div>
-
-
 
 <!-- Footer Start -->
 <footer class="bg-dark text-white py-5">
@@ -184,6 +204,26 @@
         <p><a href="#" class="text-white text-decoration-none">Contact</a></p>
       </div>
 
+      <!-- Download App & Social -->
+      <div class="col-md-4 mb-3">
+        <h6>Download App</h6>
+        <p>Save $3 with App New User Only</p>
+        <div class="mb-2">
+          <img src="/Assets/Images/Qrcode.png" alt="QR Code" style="width:80px;">
+        </div>
+        <div class="d-flex gap-2 mb-2">
+          <a href="#"><img src="/Assets/Images/googleplay.png" alt="Google Play" style="height:30px;"></a>
+          <a href="#"><img src="/Assets/Images/appstore.png" alt="App Store" style="height:30px;"></a>
+        </div>
+        <div class="d-flex gap-2">
+          <a href="#" class="text-white"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-white"><i class="bi bi-twitter"></i></a>
+          <a href="#" class="text-white"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="text-white"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+
+
       <div class="col-md-4 mb-4">
         <h6>Download App</h6>
         <p>Save $3 with App New User Only</p>
@@ -196,10 +236,5 @@
   </div>
 </footer>
 <!-- Footer End -->
-
-
-
-
-
 </body>
 </html>
